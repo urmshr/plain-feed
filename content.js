@@ -116,12 +116,12 @@
   const debouncedApply = debounce(applyHiding, DEBOUNCE_MS);
 
   try {
-    chrome.storage.local.get(DEFAULTS, (s) => {
+    chrome.storage.sync.get(DEFAULTS, (s) => {
       settings = { ...DEFAULTS, ...s };
       applyHiding();
     });
     chrome.storage.onChanged.addListener((changes, area) => {
-      if (area !== "local") return;
+      if (area !== "sync") return;
       let touched = false;
       for (const k of Object.keys(changes)) {
         if (k in settings) {

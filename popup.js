@@ -9,7 +9,7 @@ const DEFAULTS = {
 const KEYS = Object.keys(DEFAULTS);
 
 function load() {
-  chrome.storage.local.get(DEFAULTS, (s) => {
+  chrome.storage.sync.get(DEFAULTS, (s) => {
     for (const k of KEYS) {
       const el = document.getElementById(k);
       if (el) el.checked = !!s[k];
@@ -22,7 +22,7 @@ function bind() {
     const el = document.getElementById(k);
     if (!el) continue;
     el.addEventListener("change", () => {
-      chrome.storage.local.set({ [k]: el.checked });
+      chrome.storage.sync.set({ [k]: el.checked });
     });
   }
 }
