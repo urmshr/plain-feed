@@ -1,0 +1,111 @@
+:root {
+  --text: #333;
+  --text-muted: #666;
+  --text-light: #999;
+  --bg: #fff;
+  --bg-secondary: #f5f5f5;
+  --border: #ddd;
+  --fs-md: 14px;
+  --fs-sm: 12px;
+  --radius-sm: 6px;
+  --transition: 0.15s ease-in-out;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic Pro",
+    "Noto Sans JP", "Segoe UI", Roboto, sans-serif;
+  font-size: var(--fs-md);
+  line-height: 1.6;
+  padding: 16px;
+  width: 320px;
+  color: var(--text);
+  background: var(--bg);
+}
+
+h1 {
+  font-size: var(--fs-md);
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 8px;
+  margin-bottom: 4px;
+  cursor: pointer;
+  user-select: none;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition);
+}
+
+.row:hover {
+  background: var(--border);
+}
+
+.row input {
+  margin-top: 3px;
+  flex: 0 0 auto;
+  accent-color: var(--text);
+  cursor: pointer;
+}
+
+.row span {
+  display: flex;
+  flex-direction: column;
+}
+
+.row strong {
+  font-weight: 500;
+}
+
+.row small {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.hint {
+  margin-top: 12px;
+  font-size: var(--fs-sm);
+  color: var(--text-light);
+}
+
+.footer {
+  text-align: center;
+  padding-top: 8px;
+}
+
+.footer a {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  transition: text-decoration-thickness var(--transition),
+    color var(--transition);
+}
+
+.footer a:hover {
+  color: var(--text);
+  text-decoration-thickness: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #eee;
+    --text-muted: #aaa;
+    --text-light: #888;
+    --bg: #1f1f1f;
+    --bg-secondary: #2a2a2a;
+    --border: #3a3a3a;
+  }
+}

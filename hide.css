@@ -1,0 +1,15 @@
+/* JS-tagged sections (title-based). */
+ytd-rich-section-renderer[data-ytdc-hide] {
+  display: none !important;
+}
+
+/* Shorts shelf on Home/Subscriptions. */
+html[data-ytdc-hide-shorts] ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]) {
+  display: none !important;
+}
+
+/* Shorts sidebar entry. */
+html[data-ytdc-hide-shorts-tab] ytd-mini-guide-entry-renderer[data-ytdc-shorts-entry],
+html[data-ytdc-hide-shorts-tab] ytd-guide-entry-renderer[data-ytdc-shorts-entry] {
+  display: none !important;
+}
