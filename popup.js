@@ -2,6 +2,7 @@
 
 const DEFAULTS = {
   hideShorts: true,
+  hideShortsSearch: true,
   hideShortsTab: true,
   hideRelevant: true,
   hideTopics: true,

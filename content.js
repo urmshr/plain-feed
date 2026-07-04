@@ -17,12 +17,14 @@
   const HIDE_ATTR = "data-ytdc-hide";
   const SHORTS_ENTRY_ATTR = "data-ytdc-shorts-entry";
   const HTML_SHORTS_ATTR = "data-ytdc-hide-shorts";
+  const HTML_SHORTS_SEARCH_ATTR = "data-ytdc-hide-shorts-search";
   const HTML_SHORTS_TAB_ATTR = "data-ytdc-hide-shorts-tab";
   const SUBS_PATH_PREFIX = "/feed/subscriptions";
   const DEBOUNCE_MS = 50;
   const SHORTS_TITLES = new Set(["Shorts", "ショート"]);
   const DEFAULTS = {
     hideShorts: true,
+    hideShortsSearch: true,
     hideShortsTab: true,
     hideRelevant: true,
     hideTopics: true,
@@ -34,6 +36,8 @@
   if (document.documentElement) {
     if (settings.hideShorts)
       document.documentElement.setAttribute(HTML_SHORTS_ATTR, "");
+    if (settings.hideShortsSearch)
+      document.documentElement.setAttribute(HTML_SHORTS_SEARCH_ATTR, "");
     if (settings.hideShortsTab)
       document.documentElement.setAttribute(HTML_SHORTS_TAB_ATTR, "");
   }
@@ -72,6 +76,7 @@
     const html = document.documentElement;
     if (!html) return;
     html.toggleAttribute(HTML_SHORTS_ATTR, !!settings.hideShorts);
+    html.toggleAttribute(HTML_SHORTS_SEARCH_ATTR, !!settings.hideShortsSearch);
     html.toggleAttribute(HTML_SHORTS_TAB_ATTR, !!settings.hideShortsTab);
   }
 

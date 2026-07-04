@@ -1,14 +1,19 @@
-/* JS-tagged sections (title-based). */
+/* content.js tags shelves whose title matches an enabled rule (e.g. "Most relevant", "Explore more topics"). */
 ytd-rich-section-renderer[data-ytdc-hide] {
   display: none !important;
 }
 
-/* Shorts shelf on Home/Subscriptions. */
+/* Shorts shelf on Home/Subscriptions feeds. */
 html[data-ytdc-hide-shorts] ytd-rich-section-renderer:has(ytd-rich-shelf-renderer[is-shorts]) {
   display: none !important;
 }
 
-/* Shorts sidebar entry. */
+/* Shorts shelf on search results. */
+html[data-ytdc-hide-shorts-search] grid-shelf-view-model:has(ytm-shorts-lockup-view-model) {
+  display: none !important;
+}
+
+/* Shorts entry in the sidebar/mini-guide, tagged by content.js. */
 html[data-ytdc-hide-shorts-tab] ytd-mini-guide-entry-renderer[data-ytdc-shorts-entry],
 html[data-ytdc-hide-shorts-tab] ytd-guide-entry-renderer[data-ytdc-shorts-entry] {
   display: none !important;
