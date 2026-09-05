@@ -1,54 +1,52 @@
 <!doctype html>
-<html lang="en">
+<html>
   <head>
     <meta charset="UTF-8" />
-    <title>YT Declutter</title>
+    <title data-i18n="extName">YT Declutter</title>
     <link rel="stylesheet" href="popup.css" />
   </head>
   <body>
-    <h1>YT Declutter</h1>
+    <h1 data-i18n="extName">YT Declutter</h1>
 
     <label class="row">
       <input type="checkbox" id="hideShorts" />
       <span>
-        <strong>Hide Shorts shelves</strong>
-        <small>Home & Subscriptions feeds</small>
+        <strong data-i18n="optShorts">Hide Shorts</strong>
+        <small data-i18n="optShortsWhere">Home and Subscriptions feeds</small>
       </span>
     </label>
 
     <label class="row">
       <input type="checkbox" id="hideShortsSearch" />
       <span>
-        <strong>Hide Shorts shelves in search results</strong>
-        <small>Search results pages</small>
+        <strong data-i18n="optShortsSearch">Hide Shorts in search</strong>
+        <small data-i18n="optShortsSearchWhere">Search results pages</small>
       </span>
     </label>
 
     <label class="row">
       <input type="checkbox" id="hideShortsTab" />
       <span>
-        <strong>Hide Shorts sidebar tab</strong>
-        <small>All pages</small>
+        <strong data-i18n="optShortsTab">Hide Shorts in the sidebar</strong>
+        <small data-i18n="optShortsTabWhere">All pages</small>
       </span>
     </label>
 
     <label class="row">
       <input type="checkbox" id="hideRelevant" />
       <span>
-        <strong>Hide "Most relevant" / "関連が強い"</strong>
-        <small>Subscriptions feed only</small>
+        <strong data-i18n="optRelevant">Hide "Most relevant"</strong>
+        <small data-i18n="optRelevantWhere">Subscriptions feed</small>
       </span>
     </label>
 
     <label class="row">
       <input type="checkbox" id="hideTopics" />
       <span>
-        <strong>Hide "Explore more topics" / "その他のトピック"</strong>
-        <small>All pages</small>
+        <strong data-i18n="optTopics">Hide "Explore more topics"</strong>
+        <small data-i18n="optTopicsWhere">All pages</small>
       </span>
     </label>
-
-    <p class="hint">Changes apply instantly to open YouTube tabs.</p>
 
     <p class="footer">
       <a

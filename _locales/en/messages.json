@@ -1,0 +1,50 @@
+{
+  "extName": {
+    "message": "YT Declutter",
+    "description": "Extension name, shown in the toolbar and on chrome://extensions."
+  },
+  "extDescription": {
+    "message": "Hide Shorts, \"Most relevant\", and \"Explore more topics\" on YouTube.",
+    "description": "Extension description, shown on chrome://extensions."
+  },
+  "optShorts": {
+    "message": "Hide Shorts",
+    "description": "Popup: label for the Shorts shelf setting."
+  },
+  "optShortsWhere": {
+    "message": "Home and Subscriptions feeds",
+    "description": "Popup: where the Shorts shelf setting applies."
+  },
+  "optShortsSearch": {
+    "message": "Hide Shorts in search",
+    "description": "Popup: label for the search results Shorts setting."
+  },
+  "optShortsSearchWhere": {
+    "message": "Search results pages",
+    "description": "Popup: where the search results Shorts setting applies."
+  },
+  "optShortsTab": {
+    "message": "Hide Shorts in the sidebar",
+    "description": "Popup: label for the sidebar Shorts entry setting."
+  },
+  "optShortsTabWhere": {
+    "message": "All pages",
+    "description": "Popup: where the sidebar Shorts entry setting applies."
+  },
+  "optRelevant": {
+    "message": "Hide \"Most relevant\"",
+    "description": "Popup: label for the Most relevant shelf setting. The quoted text is YouTube's own shelf title."
+  },
+  "optRelevantWhere": {
+    "message": "Subscriptions feed",
+    "description": "Popup: where the Most relevant setting applies."
+  },
+  "optTopics": {
+    "message": "Hide \"Explore more topics\"",
+    "description": "Popup: label for the Explore more topics shelf setting. The quoted text is YouTube's own shelf title."
+  },
+  "optTopicsWhere": {
+    "message": "All pages",
+    "description": "Popup: where the Explore more topics setting applies."
+  }
+}

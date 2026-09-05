@@ -1,13 +1,13 @@
 :root {
   --text: #333;
   --text-muted: #666;
-  --text-light: #999;
   --bg: #fff;
   --bg-secondary: #f5f5f5;
   --border: #ddd;
   --fs-md: 14px;
   --fs-sm: 12px;
-  --radius-sm: 6px;
+  --lh: 1.6;
+  --control: 14px;
   --transition: 0.15s ease-in-out;
 }
 
@@ -18,10 +18,11 @@
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic Pro",
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic Pro",
     "Noto Sans JP", "Segoe UI", Roboto, sans-serif;
   font-size: var(--fs-md);
-  line-height: 1.6;
+  line-height: var(--lh);
   padding: 16px;
   width: 320px;
   color: var(--text);
@@ -37,23 +38,27 @@ h1 {
 .row {
   display: flex;
   align-items: flex-start;
-  gap: 8px;
-  padding: 8px;
-  margin-bottom: 4px;
+  gap: 10px;
+  padding: 11px 16px;
+  margin: 0 -16px;
   cursor: pointer;
   user-select: none;
-  background: var(--bg-secondary);
-  border-radius: var(--radius-sm);
   transition: background-color var(--transition);
 }
 
+.row + .row {
+  border-top: 1px solid var(--border);
+}
+
 .row:hover {
-  background: var(--border);
+  background: var(--bg-secondary);
 }
 
 .row input {
-  margin-top: 3px;
   flex: 0 0 auto;
+  width: var(--control);
+  height: var(--control);
+  margin-top: calc((var(--fs-md) * var(--lh) - var(--control)) / 2);
   accent-color: var(--text);
   cursor: pointer;
 }
@@ -65,6 +70,7 @@ h1 {
 
 .row strong {
   font-weight: 500;
+  line-height: var(--lh);
 }
 
 .row small {
@@ -73,15 +79,9 @@ h1 {
   margin-top: 2px;
 }
 
-.hint {
-  margin-top: 12px;
-  font-size: var(--fs-sm);
-  color: var(--text-light);
-}
-
 .footer {
   text-align: center;
-  padding-top: 8px;
+  padding-top: 16px;
 }
 
 .footer a {
@@ -90,7 +90,8 @@ h1 {
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
-  transition: text-decoration-thickness var(--transition),
+  transition:
+    text-decoration-thickness var(--transition),
     color var(--transition);
 }
 
@@ -103,7 +104,6 @@ h1 {
   :root {
     --text: #eee;
     --text-muted: #aaa;
-    --text-light: #888;
     --bg: #1f1f1f;
     --bg-secondary: #2a2a2a;
     --border: #3a3a3a;

@@ -1,0 +1,50 @@
+{
+  "extName": {
+    "message": "YT Declutter",
+    "description": "Extension name, shown in the toolbar and on chrome://extensions."
+  },
+  "extDescription": {
+    "message": "YouTube のショート、「関連が強い」、「その他のトピック」を非表示にします。",
+    "description": "Extension description, shown on chrome://extensions."
+  },
+  "optShorts": {
+    "message": "ショートを非表示",
+    "description": "Popup: label for the Shorts shelf setting."
+  },
+  "optShortsWhere": {
+    "message": "ホーム・登録チャンネル",
+    "description": "Popup: where the Shorts shelf setting applies."
+  },
+  "optShortsSearch": {
+    "message": "検索結果のショートを非表示",
+    "description": "Popup: label for the search results Shorts setting."
+  },
+  "optShortsSearchWhere": {
+    "message": "検索結果ページ",
+    "description": "Popup: where the search results Shorts setting applies."
+  },
+  "optShortsTab": {
+    "message": "サイドバーのショートを非表示",
+    "description": "Popup: label for the sidebar Shorts entry setting."
+  },
+  "optShortsTabWhere": {
+    "message": "すべてのページ",
+    "description": "Popup: where the sidebar Shorts entry setting applies."
+  },
+  "optRelevant": {
+    "message": "「関連が強い」を非表示",
+    "description": "Popup: label for the Most relevant shelf setting. The quoted text is YouTube's own shelf title."
+  },
+  "optRelevantWhere": {
+    "message": "登録チャンネル",
+    "description": "Popup: where the Most relevant setting applies."
+  },
+  "optTopics": {
+    "message": "「その他のトピック」を非表示",
+    "description": "Popup: label for the Explore more topics shelf setting. The quoted text is YouTube's own shelf title."
+  },
+  "optTopicsWhere": {
+    "message": "すべてのページ",
+    "description": "Popup: where the Explore more topics setting applies."
+  }
+}
