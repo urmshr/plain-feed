@@ -41,6 +41,11 @@ Settings are saved as you change them and sync across the devices signed in to
 the same Chrome profile. Reload an open YouTube tab if a change does not show up
 right away.
 
+## Releasing
+
+Bump `version` in `manifest.json`, then push a matching `v<version>` tag.
+GitHub Actions publishes it to the Chrome Web Store.
+
 ## License
 
 This software is licensed under the MIT license. See [LICENSE](LICENSE) for details.
