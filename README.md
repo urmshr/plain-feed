@@ -1,6 +1,6 @@
 # Plain Feed for YouTube™
 
-A browser extension that hides distracting shelves on YouTube so the feed stays focused on regular videos.
+A browser extension that hides Shorts and the "Most relevant" and "Explore more topics" shelves on YouTube.
 
 ## What it hides
 
