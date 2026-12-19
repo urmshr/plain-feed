@@ -1,10 +1,10 @@
 {
   "extName": {
-    "message": "YT Declutter",
+    "message": "Plain Feed for YouTube™",
     "description": "Extension name, shown in the toolbar and on chrome://extensions."
   },
   "extDescription": {
-    "message": "YouTube のショート、「関連が強い」、「その他のトピック」を非表示にします。",
+    "message": "YouTube™ のショート、「関連が強い」、「その他のトピック」を非表示にします。",
     "description": "Extension description, shown on chrome://extensions."
   },
   "optShorts": {

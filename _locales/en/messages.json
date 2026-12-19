@@ -1,10 +1,10 @@
 {
   "extName": {
-    "message": "YT Declutter",
+    "message": "Plain Feed for YouTube™",
     "description": "Extension name, shown in the toolbar and on chrome://extensions."
   },
   "extDescription": {
-    "message": "Hide Shorts, \"Most relevant\", and \"Explore more topics\" on YouTube.",
+    "message": "Hide Shorts, \"Most relevant\", and \"Explore more topics\" on YouTube™.",
     "description": "Extension description, shown on chrome://extensions."
   },
   "optShorts": {

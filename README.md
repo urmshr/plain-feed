@@ -1,6 +1,6 @@
-# YT Declutter
+# Plain Feed for YouTube™
 
-A Chrome extension that hides distracting shelves on YouTube so the feed stays focused on regular videos.
+A browser extension that hides distracting shelves on YouTube so the feed stays focused on regular videos.
 
 ## What it hides
 
@@ -52,6 +52,6 @@ This software is licensed under the MIT license. See [LICENSE](LICENSE) for deta
 
 ## Disclaimer
 
-"YouTube" is a trademark or registered trademark of Google LLC.
+"YouTube" is a trademark of Google LLC. This extension is not affiliated with or endorsed by Google.
 This extension is not affiliated with YouTube / Google LLC in any way.
 Use at your own risk. The developer is not responsible for any damages incurred through the use of this extension.
