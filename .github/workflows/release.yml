@@ -1,0 +1,20 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions: {}
+
+jobs:
+  release:
+    uses: urmshr/browser-extension-release/.github/workflows/chrome-web-store.yml@v1
+    permissions:
+      contents: write # GitHub release
+      id-token: write # Chrome Web Store sign-in
+    with:
+      extension-id: ${{ vars.CWS_EXTENSION_ID }}
+      publisher-id: ${{ vars.CWS_PUBLISHER_ID }}
+      workload-identity-provider: ${{ vars.GCP_WIF_PROVIDER }}
+      service-account: ${{ vars.GCP_SERVICE_ACCOUNT }}
+      exclude: "*.md"
